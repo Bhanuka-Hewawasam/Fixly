@@ -32,10 +32,17 @@ fun CustomerTrackingScreen(
     val job = uiState.job
 
     Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
-                title = { Text(if (job?.status == "Completed") "Work Summary" else "Track Provider") },
-                navigationIcon = { TextButton(onClick = onBack) { Text("Back") } }
+                title = {
+                    Text(
+                        if (job?.status == "Completed") "Work Summary" else "Track Provider",
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                    )
+                },
+                navigationIcon = { TextButton(onClick = onBack) { Text("‹  Back", fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold) } },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
             )
         }
     ) { padding ->
