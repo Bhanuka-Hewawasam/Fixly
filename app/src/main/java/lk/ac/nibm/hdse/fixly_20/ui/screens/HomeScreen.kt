@@ -1009,7 +1009,7 @@ private fun CustomerDashboardView(
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 250.dp)
+                    .heightIn(min = 280.dp)
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.real_service_provider),
@@ -1222,7 +1222,7 @@ private fun ServiceImageCard(
 ) {
     Card(
         onClick = onClick,
-        modifier = modifier.height(178.dp),
+        modifier = modifier.height(194.dp),
         shape = RoundedCornerShape(22.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 3.dp)
     ) {
