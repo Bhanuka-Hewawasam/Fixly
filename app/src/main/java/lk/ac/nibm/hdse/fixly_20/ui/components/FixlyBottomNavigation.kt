@@ -41,7 +41,7 @@ fun FixlyBottomNavBar(
 
     Surface(
         color = MaterialTheme.colorScheme.surface,
-        shadowElevation = 10.dp,
+        shadowElevation = 14.dp,
         tonalElevation = 0.dp,
         modifier = modifier
     ) {
@@ -49,7 +49,7 @@ fun FixlyBottomNavBar(
             containerColor = MaterialTheme.colorScheme.surface,
             contentColor = MaterialTheme.colorScheme.onSurface,
             windowInsets = WindowInsets.navigationBars,
-            tonalElevation = 0.dp
+            tonalElevation = 1.dp
         ) {
             items.forEach { item ->
                 val selected = currentRoute == item.route
