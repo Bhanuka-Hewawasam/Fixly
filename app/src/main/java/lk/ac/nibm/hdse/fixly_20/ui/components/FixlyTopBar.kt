@@ -41,7 +41,7 @@ fun FixlyTopBar(
 
     Surface(
         color = MaterialTheme.colorScheme.background,
-        shadowElevation = 0.dp,
+        shadowElevation = 2.dp,
         tonalElevation = 0.dp,
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -61,7 +61,7 @@ fun FixlyTopBar(
                         Image(
                             painter = painterResource(id = R.drawable.fixly_logo),
                             contentDescription = "Fixly",
-                            modifier = Modifier.size(32.dp)
+                            modifier = Modifier.size(34.dp)
                         )
                     }
                 }
