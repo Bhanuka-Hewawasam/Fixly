@@ -56,10 +56,16 @@ fun MyBookingsScreen(
     }
 
     Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
         snackbarHost = { SnackbarHost(snackbarHostState) },
         topBar = {
             TopAppBar(
-                title = { Text("My Bookings", fontWeight = FontWeight.Bold, fontSize = 20.sp) },
+                title = {
+                    Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text("My Bookings", fontWeight = FontWeight.Bold, fontSize = 20.sp)
+                        Text("Your services, all in one place", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                },
                 navigationIcon = {
                     Surface(
                         shape = CircleShape,
