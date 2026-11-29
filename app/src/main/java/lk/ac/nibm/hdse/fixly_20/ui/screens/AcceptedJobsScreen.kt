@@ -51,7 +51,12 @@ fun AcceptedJobsScreen(
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.background
                 ),
-                title = { Text("My Accepted Jobs", fontWeight = FontWeight.Bold, fontSize = 20.sp) },
+                title = {
+                    Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text("My Accepted Jobs", fontWeight = FontWeight.Bold, fontSize = 20.sp)
+                        Text("Your active work, organised", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                },
                 navigationIcon = {
                     Surface(
                         shape = CircleShape,
