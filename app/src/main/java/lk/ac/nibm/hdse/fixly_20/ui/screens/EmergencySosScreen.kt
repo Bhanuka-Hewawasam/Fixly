@@ -191,7 +191,7 @@ fun EmergencySosScreen(
                     ) {
                         Box(
                             modifier = Modifier
-                                .size(9.dp)
+                                .size(10.dp)
                                 .clip(CircleShape)
                                 .background(Color(0xFFEF4444))
                         )
@@ -199,7 +199,7 @@ fun EmergencySosScreen(
                             text = "Emergency",
                             style = MaterialTheme.typography.titleLarge.copy(
                                 fontWeight = FontWeight.Bold,
-                                fontSize = 19.sp,
+                                fontSize = 20.sp,
                                 color = Color(0xFF0F172A)
                             )
                         )
