@@ -61,7 +61,7 @@ fun FixlyTopBar(
                         Image(
                             painter = painterResource(id = R.drawable.fixly_logo),
                             contentDescription = "Fixly",
-                            modifier = Modifier.size(34.dp)
+                            modifier = Modifier.size(38.dp)
                         )
                     }
                 }

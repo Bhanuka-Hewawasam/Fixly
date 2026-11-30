@@ -53,8 +53,8 @@ fun AcceptedJobsScreen(
                 ),
                 title = {
                     Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
-                        Text("My Accepted Jobs", fontWeight = FontWeight.Bold, fontSize = 20.sp)
-                        Text("Your active work, organised", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("My Accepted Jobs", fontWeight = FontWeight.ExtraBold, fontSize = 21.sp)
+                        Text("Your active work, organised", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 },
                 navigationIcon = {

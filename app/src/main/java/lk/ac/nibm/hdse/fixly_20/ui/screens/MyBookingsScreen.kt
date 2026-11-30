@@ -128,14 +128,14 @@ fun MyBookingsScreen(
                         Surface(
                             shape = CircleShape,
                             color = MaterialTheme.colorScheme.primaryContainer,
-                            modifier = Modifier.size(76.dp)
+                            modifier = Modifier.size(84.dp)
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
                                     imageVector = Icons.Outlined.EventNote,
                                     contentDescription = null,
                                     tint = MaterialTheme.colorScheme.primary,
-                                    modifier = Modifier.size(34.dp)
+                                    modifier = Modifier.size(38.dp)
                                 )
                             }
                         }

@@ -187,11 +187,11 @@ fun AvailableJobsScreen(
                             )
                             Spacer(modifier = Modifier.width(5.dp))
                             Text(
-                                text = "Live",
+                                text = "LIVE",
                                 style = MaterialTheme.typography.labelMedium.copy(
                                     fontWeight = FontWeight.Bold,
                                     color = MaterialTheme.colorScheme.tertiary,
-                                    fontSize = 12.sp
+                                    fontSize = 11.sp
                                 )
                             )
                         }

@@ -225,7 +225,7 @@ fun ProfileScreen(
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
-                title = { Text("Profile", fontWeight = FontWeight.Bold, fontSize = 20.sp) },
+                title = { Text("Profile", fontWeight = FontWeight.ExtraBold, fontSize = 21.sp) },
                 navigationIcon = {
                     Surface(
                         shape = CircleShape,

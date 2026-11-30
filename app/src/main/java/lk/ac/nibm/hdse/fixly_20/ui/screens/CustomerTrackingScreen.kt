@@ -88,7 +88,7 @@ private fun CompletedContent(
             .verticalScroll(rememberScrollState())
             .padding(16.dp)
     ) {
-        Text(job.category, style = MaterialTheme.typography.headlineSmall)
+        Text(job.category, style = MaterialTheme.typography.headlineSmall.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.ExtraBold))
         AssistChip(
             onClick = {},
             label = { Text(if (job.customerConfirmed) "✓ Confirmed" else "Awaiting your confirmation") }
@@ -98,7 +98,7 @@ private fun CompletedContent(
         Text(job.description, style = MaterialTheme.typography.bodyMedium)
 
         Spacer(modifier = Modifier.height(20.dp))
-        Text("Work Evidence", style = MaterialTheme.typography.titleMedium)
+        Text("Work Evidence", style = MaterialTheme.typography.titleLarge.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold))
         Spacer(modifier = Modifier.height(8.dp))
 
         EvidencePhotoCard(title = "Before", photoUrl = job.beforePhotoUrl)
