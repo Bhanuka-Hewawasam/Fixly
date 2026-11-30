@@ -225,7 +225,7 @@ fun PostJobScreen(
 
             // Horizontal Scrollable / Grid Category Selection
             LazyRow(
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 items(categories) { category ->
@@ -233,7 +233,7 @@ fun PostJobScreen(
                         category = category,
                         isSelected = selectedCategory == category,
                         onClick = { selectedCategory = category },
-                        modifier = Modifier.width(105.dp)
+                        modifier = Modifier.width(116.dp)
                     )
                 }
             }
