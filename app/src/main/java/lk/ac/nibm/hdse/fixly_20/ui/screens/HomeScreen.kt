@@ -1009,7 +1009,7 @@ private fun CustomerDashboardView(
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 280.dp)
+                    .heightIn(min = 310.dp)
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.real_service_provider),
@@ -1060,14 +1060,14 @@ private fun CustomerDashboardView(
                         }
                     }
                     Text(
-                        "Your home.\nOur priority.",
+                        "Home care,\nwithout the hassle.",
                         color = Color.White,
                         fontSize = 31.sp,
                         lineHeight = 35.sp,
                         fontWeight = FontWeight.ExtraBold
                     )
                     Text(
-                        "Reliable help for everyday repairs and home services, all in one place.",
+                        "Book trusted local professionals for repairs, maintenance and the little jobs that make a house feel like home.",
                         color = Color.White.copy(alpha = 0.86f),
                         style = MaterialTheme.typography.bodyMedium,
                         lineHeight = 21.sp
