@@ -217,7 +217,7 @@ fun PostJobScreen(
                 .fillMaxSize()
                 .padding(padding)
                 .verticalScroll(rememberScrollState())
-                .padding(20.dp)
+                .padding(horizontal = 22.dp, vertical = 20.dp)
         ) {
             // --- Section 1: Service Category ---
             FormSectionHeader(number = "1", title = "Select Service Category")
