@@ -981,7 +981,7 @@ private fun CustomerDashboardView(
             modifier = Modifier.fillMaxWidth(),
             singleLine = true,
             shape = RoundedCornerShape(20.dp),
-            placeholder = { Text("What do you need help with?") },
+            placeholder = { Text("Search plumbing, electrical, cleaning...") },
             leadingIcon = {
                 Icon(Icons.Outlined.Search, contentDescription = "Search services")
             },

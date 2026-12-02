@@ -148,7 +148,7 @@ fun FixlyTopBar(
                                     ) {
                                         Text(
                                             text = initial.toString(),
-                                            style = MaterialTheme.typography.titleMedium.copy(
+                                            style = MaterialTheme.typography.titleLarge.copy(
                                                 color = Color.White,
                                                 fontWeight = FontWeight.Bold
                                             )
@@ -163,7 +163,7 @@ fun FixlyTopBar(
                     } else {
                         Text(
                             text = initial.toString(),
-                            style = MaterialTheme.typography.titleMedium.copy(
+                            style = MaterialTheme.typography.titleLarge.copy(
                                 color = Color.White,
                                 fontWeight = FontWeight.Bold
                             )

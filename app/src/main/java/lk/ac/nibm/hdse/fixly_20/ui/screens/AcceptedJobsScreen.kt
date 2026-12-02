@@ -54,7 +54,7 @@ fun AcceptedJobsScreen(
                 title = {
                     Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
                         Text("My Accepted Jobs", fontWeight = FontWeight.ExtraBold, fontSize = 21.sp)
-                        Text("Your active work, organised", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("Manage accepted work and keep each customer informed", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 },
                 navigationIcon = {

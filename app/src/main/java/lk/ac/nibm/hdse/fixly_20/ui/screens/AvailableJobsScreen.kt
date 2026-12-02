@@ -149,7 +149,7 @@ fun AvailableJobsScreen(
                         )
                         Spacer(modifier = Modifier.height(1.dp))
                         Text(
-                            text = "Western Province • Sri Lanka",
+                            text = "Opportunities based on your location",
                             style = MaterialTheme.typography.bodySmall.copy(
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 fontSize = 12.sp

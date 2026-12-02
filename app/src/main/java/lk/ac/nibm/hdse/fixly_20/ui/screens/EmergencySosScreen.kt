@@ -235,7 +235,7 @@ fun EmergencySosScreen(
                             )
                             Spacer(modifier = Modifier.width(3.dp))
                             Text(
-                                text = "24/7 Live",
+                                text = "SOS SUPPORT",
                                 style = MaterialTheme.typography.labelMedium.copy(
                                     fontWeight = FontWeight.Bold,
                                     color = Color(0xFFDC2626),

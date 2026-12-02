@@ -244,7 +244,7 @@ fun ProfileScreen(
                         modifier = Modifier.padding(end = 16.dp).size(40.dp)
                     ) {
                         IconButton(onClick = { showSettingsSheet = true }) {
-                            Icon(Icons.Outlined.Settings, contentDescription = "Settings", modifier = Modifier.size(20.dp))
+                            Icon(Icons.Outlined.Settings, contentDescription = "Open profile settings", modifier = Modifier.size(20.dp))
                         }
                     }
                 }

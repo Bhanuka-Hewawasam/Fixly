@@ -59,7 +59,7 @@ fun FixlyBottomNavBar(
                     icon = {
                         Icon(
                             imageVector = item.icon,
-                            contentDescription = item.title,
+                            contentDescription = "${item.title} tab",
                             tint = when {
                                 item == BottomNavItem.Emergency && selected -> MaterialTheme.colorScheme.error
                                 selected -> MaterialTheme.colorScheme.primary
