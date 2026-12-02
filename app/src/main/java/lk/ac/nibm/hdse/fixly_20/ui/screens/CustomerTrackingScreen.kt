@@ -41,7 +41,7 @@ fun CustomerTrackingScreen(
                         style = MaterialTheme.typography.titleLarge.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
                     )
                 },
-                navigationIcon = { TextButton(onClick = onBack) { Text("‹  Back", fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold) } },
+                navigationIcon = { TextButton(onClick = onBack) { Text("Back to bookings", fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold) } },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
             )
         }
