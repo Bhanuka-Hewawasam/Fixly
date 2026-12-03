@@ -21,6 +21,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.semantics.Role
 import coil.compose.AsyncImagePainter
 import coil.compose.SubcomposeAsyncImage
 import coil.compose.SubcomposeAsyncImageContent
@@ -113,6 +114,7 @@ fun FixlyTopBar(
                         .clickable(
                             enabled = onAvatarClick != null,
                             onClickLabel = "Open profile and account menu",
+                            role = Role.Button,
                             onClick = { onAvatarClick?.invoke() }
                         ),
                     contentAlignment = Alignment.Center
