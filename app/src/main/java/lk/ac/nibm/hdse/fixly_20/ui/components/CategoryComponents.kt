@@ -107,7 +107,8 @@ fun CategoryCard(
                 ),
                 color = foreground,
                 textAlign = TextAlign.Center,
-                maxLines = 1,
+                minLines = 2,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
         }
