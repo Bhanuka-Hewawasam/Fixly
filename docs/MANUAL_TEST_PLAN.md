@@ -42,3 +42,13 @@ Run these checks on an emulator and at least one physical Android device.
 - [ ] Verify loading, empty and error states.
 - [ ] Test small screens and large font sizes.
 - [ ] Confirm no fake profile data or hard-coded personal information appears.
+
+## Visual polish regression
+
+- [ ] Confirm category cards show distinct accents for plumbing, electrical, cleaning, painting, gardening, computer and mechanic services.
+- [ ] Confirm long category labels wrap to two lines without clipping or changing card alignment.
+- [ ] Confirm the rounded bottom navigation respects system navigation insets on gesture and three-button navigation.
+- [ ] Confirm the active tab indicator and labels remain readable in light and dark themes.
+- [ ] Confirm the profile avatar remains operable with TalkBack and the notification badge remains readable.
+- [ ] Confirm shared empty states are centered, readable and do not hide the screen's bottom navigation.
+- [ ] Confirm typography remains readable at the largest supported system font scale.
