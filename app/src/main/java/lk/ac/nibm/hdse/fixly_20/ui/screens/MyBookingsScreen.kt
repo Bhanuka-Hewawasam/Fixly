@@ -26,6 +26,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import lk.ac.nibm.hdse.fixly_20.model.JobPost
 import lk.ac.nibm.hdse.fixly_20.ui.components.BottomNavItem
 import lk.ac.nibm.hdse.fixly_20.ui.components.FixlyBottomNavBar
+import lk.ac.nibm.hdse.fixly_20.ui.components.EmptyStateView
 import lk.ac.nibm.hdse.fixly_20.ui.components.getCategoryVectorIcon
 import lk.ac.nibm.hdse.fixly_20.viewmodel.MyBookingsViewModel
 
@@ -118,47 +119,17 @@ fun MyBookingsScreen(
             }
             uiState.jobs.isEmpty() -> {
                 Box(
-                    modifier = Modifier.fillMaxSize().padding(padding).padding(28.dp),
+                    modifier = Modifier.fillMaxSize().padding(padding),
                     contentAlignment = Alignment.Center
                 ) {
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        Surface(
-                            shape = CircleShape,
-                            color = MaterialTheme.colorScheme.primaryContainer,
-                            modifier = Modifier.size(84.dp)
-                        ) {
-                            Box(contentAlignment = Alignment.Center) {
-                                Icon(
-                                    imageVector = Icons.Outlined.EventNote,
-                                    contentDescription = null,
-                                    tint = MaterialTheme.colorScheme.primary,
-                                    modifier = Modifier.size(38.dp)
-                                )
-                            }
-                        }
-                        Text(
-                            text = "No bookings yet",
-                            style = MaterialTheme.typography.titleLarge,
-                            fontWeight = FontWeight.Bold,
-                            color = MaterialTheme.colorScheme.onSurface
-                        )
-                        Text(
-                            text = "Your service requests and their progress will appear here. Start by finding the help you need.",
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            textAlign = androidx.compose.ui.text.style.TextAlign.Center
-                        )
-                        Button(
-                            onClick = onHome,
-                            shape = RoundedCornerShape(14.dp),
-                            modifier = Modifier.padding(top = 4.dp)
-                        ) {
-                            Text("Explore services")
-                        }
-                    }
+                    EmptyStateView(
+                        icon = Icons.Outlined.EventNote,
+                        title = "No bookings yet",
+                        message = "Your service requests and their progress will appear here. Start by finding the help you need.",
+                        actionButtonText = "Explore services",
+                        onActionClick = onHome,
+                        modifier = Modifier.padding(horizontal = 8.dp)
+                    )
                 }
             }
             else -> {
