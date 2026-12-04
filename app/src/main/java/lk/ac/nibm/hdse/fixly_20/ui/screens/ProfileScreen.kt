@@ -214,10 +214,14 @@ fun ProfileScreen(
     LaunchedEffect(mapPoint) { cameraPositionState.position = CameraPosition.fromLatLngZoom(mapPoint, 14f) }
 
     val userName = uiState.user?.name.orEmpty().ifBlank { "Your name" }
-    val userInitials = userName.split(" ").let { parts ->
-        if (parts.size >= 2) "${parts[0].firstOrNull() ?: 'S'}${parts[1].firstOrNull() ?: 'B'}"
-        else "SB"
-    }.uppercase()
+    val userInitials = userName.trim()
+        .split(Regex("\\s+"))
+        .filter { it.isNotBlank() }
+        .take(2)
+        .mapNotNull { it.firstOrNull() }
+        .joinToString("")
+        .uppercase()
+        .ifBlank { "U" }
 
     val isProvider = uiState.user?.roles?.contains("provider") == true
 
