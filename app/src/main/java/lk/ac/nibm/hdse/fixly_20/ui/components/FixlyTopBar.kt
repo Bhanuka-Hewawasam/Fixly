@@ -92,7 +92,11 @@ fun FixlyTopBar(
                         ) {
                             Icon(
                                 imageVector = Icons.Outlined.Notifications,
-                                contentDescription = "Notifications",
+                                contentDescription = if (unreadNotificationCount > 0) {
+                                    "Notifications, $unreadNotificationCount unread"
+                                } else {
+                                    "Notifications"
+                                },
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }
