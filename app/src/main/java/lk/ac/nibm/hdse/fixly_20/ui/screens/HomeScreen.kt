@@ -1469,7 +1469,7 @@ private fun TrustVerificationBanner(
                         horizontalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Text(
-                            text = "100% Trusted Service",
+                            text = "Trusted Local Professionals",
                             style = MaterialTheme.typography.titleSmall.copy(
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 14.5.sp,
@@ -1487,7 +1487,7 @@ private fun TrustVerificationBanner(
                     Spacer(modifier = Modifier.height(2.dp))
 
                     Text(
-                        text = "Background-verified professionals ready for all home maintenance & urgent fixes.",
+                        text = "Find local professionals for home maintenance and urgent fixes.",
                         style = MaterialTheme.typography.bodySmall.copy(
                             fontSize = 12.sp,
                             lineHeight = 16.sp,
