@@ -292,7 +292,8 @@ private fun AcceptedJobCard(
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             fontSize = 12.5.sp
                         ),
-                        maxLines = 1
+                        maxLines = 2,
+                        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
                     )
                 }
                 Text(
