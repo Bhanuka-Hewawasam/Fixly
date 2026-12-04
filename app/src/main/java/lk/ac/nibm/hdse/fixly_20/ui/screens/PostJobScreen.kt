@@ -257,7 +257,11 @@ fun PostJobScreen(
 
             // Photo Attachment Picker
             FixlySecondaryButton(
-                text = if (selectedImages.isEmpty()) "Attach Photos of Problem (Optional)" else "${selectedImages.size} Photo(s) Attached ✓",
+                text = if (selectedImages.isEmpty()) {
+                    "Attach Photos of Problem (Optional)"
+                } else {
+                    "${selectedImages.size} photo${if (selectedImages.size == 1) "" else "s"} attached"
+                },
                 icon = Icons.Default.AddAPhoto,
                 onClick = { multiImagePicker.launch("image/*") }
             )
