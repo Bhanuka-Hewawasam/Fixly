@@ -16,6 +16,8 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.unit.dp
 
 fun getCategoryVectorIcon(category: String): ImageVector {
@@ -74,7 +76,7 @@ fun CategoryCard(
         color = container,
         border = BorderStroke(if (isSelected) 1.7.dp else 1.dp, border),
         shadowElevation = if (isSelected) 4.dp else 1.dp,
-        modifier = modifier
+        modifier = modifier.semantics { selected = isSelected }
     ) {
         Column(
             horizontalAlignment = Alignment.CenterHorizontally,

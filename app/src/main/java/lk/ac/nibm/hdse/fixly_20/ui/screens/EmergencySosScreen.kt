@@ -1045,7 +1045,12 @@ private fun WaitingContent(
 private fun ResponseCard(response: EmergencyResponse, onCall: () -> Unit) {
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp)) {
-            Text(response.providerName, style = MaterialTheme.typography.titleMedium)
+            Text(
+                response.providerName,
+                style = MaterialTheme.typography.titleMedium,
+                maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis
+            )
             Text(
                 formatRating(response.providerRating, response.providerReviewCount),
                 style = MaterialTheme.typography.bodySmall,
