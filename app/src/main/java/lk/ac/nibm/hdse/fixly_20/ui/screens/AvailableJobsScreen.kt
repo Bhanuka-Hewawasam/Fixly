@@ -46,6 +46,7 @@ import com.google.firebase.firestore.GeoPoint
 import lk.ac.nibm.hdse.fixly_20.model.JobPost
 import lk.ac.nibm.hdse.fixly_20.ui.components.BottomNavItem
 import lk.ac.nibm.hdse.fixly_20.ui.components.FixlyBottomNavBar
+import lk.ac.nibm.hdse.fixly_20.ui.components.EmptyStateView
 import lk.ac.nibm.hdse.fixly_20.ui.components.getCategoryVectorIcon
 import lk.ac.nibm.hdse.fixly_20.util.jobTimeConflictMessage
 import lk.ac.nibm.hdse.fixly_20.viewmodel.AvailableJobsViewModel
@@ -294,40 +295,14 @@ fun AvailableJobsScreen(
 
                     if (uiState.visibleJobs.isEmpty()) {
                         Box(
-                            modifier = Modifier.fillMaxSize().padding(28.dp),
+                            modifier = Modifier.fillMaxSize().padding(20.dp),
                             contentAlignment = Alignment.Center
                         ) {
-                            Column(
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(12.dp)
-                            ) {
-                                Surface(
-                                    shape = CircleShape,
-                                    color = MaterialTheme.colorScheme.primaryContainer,
-                                    modifier = Modifier.size(76.dp)
-                                ) {
-                                    Box(contentAlignment = Alignment.Center) {
-                                        Icon(
-                                            imageVector = Icons.Outlined.WorkOutline,
-                                            contentDescription = null,
-                                            tint = MaterialTheme.colorScheme.primary,
-                                            modifier = Modifier.size(34.dp)
-                                        )
-                                    }
-                                }
-                                Text(
-                                    text = "No nearby jobs yet",
-                                    style = MaterialTheme.typography.titleLarge,
-                                    fontWeight = FontWeight.Bold,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                                Text(
-                                    text = "There are no open requests within ${uiState.radiusKm} km right now. Check again later or expand your search radius.",
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                    textAlign = TextAlign.Center
-                                )
-                            }
+                            EmptyStateView(
+                                icon = Icons.Outlined.WorkOutline,
+                                title = "No nearby jobs yet",
+                                message = "There are no open requests within ${uiState.radiusKm} km right now. Check again later or expand your search radius."
+                            )
                         }
                     } else {
                         Row(

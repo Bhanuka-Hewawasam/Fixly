@@ -2,6 +2,7 @@ package lk.ac.nibm.hdse.fixly_20.ui.components
 
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Emergency
@@ -12,6 +13,7 @@ import androidx.compose.material.icons.outlined.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -41,9 +43,10 @@ fun FixlyBottomNavBar(
 
     Surface(
         color = MaterialTheme.colorScheme.surface,
-        shadowElevation = 14.dp,
-        tonalElevation = 0.dp,
-        modifier = modifier
+        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp),
+        shadowElevation = 12.dp,
+        tonalElevation = 2.dp,
+        modifier = modifier.clip(RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp))
     ) {
         NavigationBar(
             containerColor = MaterialTheme.colorScheme.surface,

@@ -26,8 +26,8 @@ fun FixlyPrimaryButton(
         enabled = enabled && !isLoading,
         shape = FixlyButtonShape,
         elevation = ButtonDefaults.buttonElevation(
-            defaultElevation = 1.dp,
-            pressedElevation = 0.dp,
+            defaultElevation = 0.dp,
+            pressedElevation = 2.dp,
             disabledElevation = 0.dp
         ),
         colors = ButtonDefaults.buttonColors(
